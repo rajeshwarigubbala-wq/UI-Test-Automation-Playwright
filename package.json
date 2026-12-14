@@ -1,0 +1,15 @@
+{
+  "name": "studykart-ui-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright UI tests for the StudyKart QA practice app (EdVyro Software Testing internship).",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}
